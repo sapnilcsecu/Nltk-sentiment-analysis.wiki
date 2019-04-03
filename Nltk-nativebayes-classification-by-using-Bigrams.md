@@ -10,6 +10,7 @@
 	<li>Training and Test Sets</li>
 	<li>Training Text Classification Model and Evaluating The Model</li>
 </ol>
+
 <h2>Importing Libraries</h2>
 
 <p>Execute the following script to import the required libraries:</p>
@@ -24,16 +25,16 @@ import itertools</p>
 
 <h2>Importing The movie_reviews dataset&nbsp;</h2>
 
-<p>Execute the following script for importing movie_reviews dataset</p>
+<p>Execute the following script for importing movie_reviews dataset.</p>
 
 <p>&nbsp; &nbsp; pid = movie_reviews.fileids(&#39;neg&#39;)<br />
 &nbsp; &nbsp; nid = movie_reviews.fileids(&#39;pos&#39;)</p>
 
+<p>&nbsp;next code segment return bigram feature&nbsp;</p>
+
 <p>&nbsp; &nbsp; prev = [(features(movie_reviews.words(fileids = id)), &#39;positive&#39;) for id in pid]<br />
 &nbsp; &nbsp; nrev = [(features(movie_reviews.words(fileids = id)), &#39;negative&#39;) for id in nid]</p>
 
-<p>&nbsp; &nbsp; ncutoff = int(len(nrev)*3/4)<br />
-&nbsp; &nbsp; pcutoff = int(len(prev)*3/4)</p>
 <h2>Training and Testing Sets</h2>
 
 <p>&nbsp;following script return the training and testing set</p>
@@ -51,4 +52,3 @@ import itertools</p>
 &nbsp; &nbsp; print (&quot;Accuracy is : &quot;, util.accuracy(classifier, test_set) * 100)</p>
 
 <p>&nbsp;</p>
-
