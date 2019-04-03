@@ -34,3 +34,21 @@ import itertools</p>
 
 <p>&nbsp; &nbsp; ncutoff = int(len(nrev)*3/4)<br />
 &nbsp; &nbsp; pcutoff = int(len(prev)*3/4)</p>
+<h2>Training and Testing Sets</h2>
+
+<p>&nbsp;following script return the training and testing set</p>
+
+<p>&nbsp; &nbsp; &nbsp;train_set = nrev[:ncutoff] + prev[:pcutoff]<br />
+&nbsp; &nbsp; &nbsp;test_set = nrev[ncutoff:] + prev[pcutoff:]</p>
+
+<h2>Training Text Classification Model and Evaluating The Model</h2>
+
+<p>&nbsp;following script train the&nbsp;Text Classification Model and Evaluating The Model</p>
+
+<p>&nbsp; &nbsp;classifier = NaiveBayesClassifier.train(train_set)</p>
+
+<p>&nbsp; &nbsp; # Accuracy<br />
+&nbsp; &nbsp; print (&quot;Accuracy is : &quot;, util.accuracy(classifier, test_set) * 100)</p>
+
+<p>&nbsp;</p>
+
