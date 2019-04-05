@@ -52,3 +52,5 @@ import itertools</p>
 &nbsp; &nbsp; print (&quot;Accuracy is : &quot;, util.accuracy(classifier, test_set) * 100)</p>
 
 <p>&nbsp;</p>
+<p><strong>complere source code you can get in this link&nbsp;<a href="https://github.com/sapnilcsecu/Nltk-sentiment-analysis/blob/master/Sentiemnt-train-model/train_model/movie_review_using_bigram.py">movie_review_using_bigram</a></strong></p>
+
